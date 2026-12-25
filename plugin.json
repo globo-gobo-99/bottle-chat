@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "bottle.chat",
+	"version": "0.1.0",
+	"title": "Bottle-Chat",
+	"description": "Loopback-gated WebSocket & HTTP terminal breakout bridge for live Pi Roam sessions (zero-drift sync with browser)."
+}
