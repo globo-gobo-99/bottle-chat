@@ -11,6 +11,8 @@ Fast terminal chat client (Textual TUI + line-mode CLI) and loopback WebSocket/H
 
 ## Install & Run
 
+> **Prerequisites (bare Linux VMs):** `pi-roam plugin install git:...` requires system `git` and `npm` on `PATH` (e.g. `sudo apt-get install -y git npm` on Debian/Ubuntu), since Pi Roam bundles `node` without `npm`.
+
 ```bash
 pi-roam plugin install git:github.com/globo-gobo-99/bottle-chat --yes
 pi-roam plugin on bottle.chat
